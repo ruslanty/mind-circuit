@@ -1,0 +1,36 @@
+# MIND CIRCUIT
+
+**Play. Learn. Outthink.**
+
+Six interactive experiments in classical artificial intelligence. Explore how algorithms predict, reason, learn and plan. Runs entirely in your browser, with English, Russian and Latvian interfaces.
+
+## Experiments
+
+| Experiment | Method | Challenge |
+|---|---|---|
+| Predict Me | Frequencies, Markov chains, adaptive ensemble | Stay unpredictable as the machine learns your choices |
+| Deduction | Constraint satisfaction, information gain per cost | Identify the culprit before the assistant |
+| Hunter | Tabular Q-learning | Collect energy and reach the exit |
+| Classifier | K-nearest neighbors | Draw an object, inspect neighbors and teach corrections |
+| Five | Regret Matching+ | Play rock, paper, scissors, lizard, Spock |
+| Tactics | Minimax, alpha-beta pruning | Play 6×6 Reversi and inspect the search tree |
+
+## Run locally
+
+From the project directory, run `python3 -m http.server 8000` and visit [localhost:8000](http://localhost:8000/). No build or package installation is required. Learning data is saved in the browser for experiments that support it.
+
+## Tests
+
+Run `node --test tests/algorithms.test.cjs` with Node.js 18 or newer.
+
+## Dataset
+
+Classifier includes 3,500 training drawings and 300 held-out drawings from ten Google Quick, Draw! categories. The dataset is included; no download is needed to play. To regenerate the sample, run `python3 tools/prepare.py`. See [DATASET.md](DATASET.md) for attribution and processing details.
+
+## Hosting
+
+Serve the project root as a static site, including under a GitHub Pages repository subpath.
+
+## License
+
+Code: [MIT](LICENSE). Quick, Draw! sample: [CC BY 4.0](DATASET.md).
