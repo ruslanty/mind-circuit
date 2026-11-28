@@ -2,7 +2,9 @@
 
 **Play. Learn. Outthink.**
 
-[**Play online →**](https://ruslanty.github.io/mind-circuit/) · [MIT License](LICENSE) · [Tests](https://github.com/ruslanty/mind-circuit/actions/workflows/tests.yml)
+[![Tests](https://github.com/ruslanty/mind-circuit/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/ruslanty/mind-circuit/actions/workflows/tests.yml) [![Release](https://img.shields.io/github/v/release/ruslanty/mind-circuit)](https://github.com/ruslanty/mind-circuit/releases/latest) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+[**Play online →**](https://ruslanty.github.io/mind-circuit/)
 
 Six interactive experiments in classical artificial intelligence. Explore how algorithms predict, reason, learn and plan. Runs entirely in your browser, with English, Russian and Latvian interfaces.
 
