@@ -1,40 +1,40 @@
 (()=>{
   const langs=['en','ru','lv'],key='mvm.lang';
   const metadata={
-    home:{
-      en:['MIND CIRCUIT — Play. Learn. Outthink.','Explore six interactive experiments in classical AI: prediction, logic, learning, classification and strategic search.'],
-      ru:['MIND CIRCUIT — классический искусственный интеллект','Шесть интерактивных экспериментов: предсказание, логика, обучение, классификация и поиск ходов.'],
-      lv:['MIND CIRCUIT — klasiskais mākslīgais intelekts','Seši klasiskā MI eksperimenti: prognozēšana, loģika, mācīšanās, klasifikācija un gājienu meklēšana.']
+    "home":{
+      en:["MIND CIRCUIT — Interactive Classical AI Experiments","Play six interactive experiments in classical AI. Explore prediction, logical reasoning, Q-learning, drawing recognition and game search in your browser."],
+      ru:["MIND CIRCUIT — интерактивные эксперименты с классическим ИИ","Шесть интерактивных экспериментов с классическим ИИ: предсказание поведения, логический вывод, обучение, распознавание рисунков и поиск ходов."],
+      lv:["MIND CIRCUIT — interaktīvi klasiskā MI eksperimenti","Seši interaktīvi klasiskā MI eksperimenti: uzvedības prognozēšana, loģiskā spriešana, mācīšanās, zīmējumu atpazīšana un gājienu meklēšana."]
     },
-    'predict-me':{
-      en:['Predict Me — Markov chains | MIND CIRCUIT','Test whether Markov chains and online learning can predict your next choice in this browser-based classical AI experiment.'],
-      ru:['Predict Me — цепи Маркова | MIND CIRCUIT','Проверь, смогут ли цепи Маркова и онлайн-обучение предсказать твой следующий выбор. Эксперимент работает в браузере.'],
-      lv:['Predict Me — Markova ķēdes | MIND CIRCUIT','Pārbaudi, vai Markova ķēdes un mācīšanās tiešsaistē spēj paredzēt tavu nākamo izvēli. Eksperiments darbojas pārlūkā.']
+    "predict-me":{
+      en:["Predict Me — AI Prediction Game | MIND CIRCUIT","Can AI predict your next move? Choose shapes and test an adaptive predictor based on Markov chains. See which patterns it learns over time."],
+      ru:["Predict Me — предсказание ходов с помощью ИИ | MIND CIRCUIT","Выбирай фигуры и проверяй, сможет ли ИИ предсказать твой следующий ход. Наблюдай, какие закономерности обнаруживают цепи Маркова."],
+      lv:["Predict Me — MI gājienu prognozēšanas spēle | MIND CIRCUIT","Izvēlies figūras un pārbaudi, vai MI spēj paredzēt tavu nākamo gājienu. Vēro, kādas likumsakarības atklāj Markova ķēdes."]
     },
-    deduction:{
-      en:['Deduction — logical reasoning | MIND CIRCUIT','Investigate a case alongside a classical AI assistant using evidence, constraints and information gain.'],
-      ru:['Deduction — логический вывод | MIND CIRCUIT','Расследуй дело вместе с классическим ИИ-ассистентом, выбирая улики по их полезности и стоимости.'],
-      lv:['Deduction — loģiskā spriešana | MIND CIRCUIT','Izmeklē lietu kopā ar klasiskā MI asistentu, izvēloties pierādījumus pēc to lietderības un izmaksām.']
+    "deduction":{
+      en:["Deduction — Detective Logic Game vs AI | MIND CIRCUIT","Solve a mystery against an AI detective. Choose evidence, eliminate suspects and compare your investigation with an information gain algorithm."],
+      ru:["Deduction — детективная логическая игра против ИИ | MIND CIRCUIT","Раскрой дело быстрее ИИ. Изучай улики, исключай подозреваемых и сравнивай свои решения с алгоритмом, оценивающим полезность информации."],
+      lv:["Deduction — detektīvspēle pret MI | MIND CIRCUIT","Atklāj vainīgo ātrāk par MI. Izvēlies pierādījumus, izslēdz aizdomās turamos un salīdzini savu izmeklēšanu ar informācijas ieguvuma algoritmu."]
     },
-    hunter:{
-      en:['Hunter — Q-learning | MIND CIRCUIT','Escape a pursuer that learns with tabular Q-learning in this browser-based game.'],
-      ru:['Hunter — обучение с подкреплением | MIND CIRCUIT','Сбеги от преследователя, который обучается с помощью табличного Q-learning. Игра работает в браузере.'],
-      lv:['Hunter — pastiprinātā mācīšanās | MIND CIRCUIT','Izbēdz no vajātāja, kas mācās ar tabulāru Q-learning. Spēle darbojas pārlūkā.']
+    "hunter":{
+      en:["Hunter — AI Chase Game with Q-Learning | MIND CIRCUIT","Collect energy and escape an AI hunter in a maze. See how reinforcement learning and a Q-table change the opponent's decisions across matches."],
+      ru:["Hunter — погоня с Q-learning | MIND CIRCUIT","Собери энергию и сбеги от ИИ-охотника в лабиринте. Наблюдай, как обучение с подкреплением меняет его решения от матча к матчу."],
+      lv:["Hunter — MI vajāšanas spēle ar Q-learning | MIND CIRCUIT","Savāc enerģiju un izbēdz no MI mednieka labirintā. Vēro, kā pastiprinātā mācīšanās un Q-tabula maina pretinieka lēmumus."]
     },
-    classifier:{
-      en:['Classifier — K-nearest neighbors | MIND CIRCUIT','Draw an object and test K-nearest neighbors on Google Quick, Draw! examples, including held-out samples.'],
-      ru:['Classifier — метод ближайших соседей | MIND CIRCUIT','Нарисуй предмет и проверь метод ближайших соседей на рисунках Google Quick, Draw!, включая контрольные примеры.'],
-      lv:['Classifier — k tuvāko kaimiņu metode | MIND CIRCUIT','Uzzīmē priekšmetu un pārbaudi k tuvāko kaimiņu metodi ar Google Quick, Draw! attēliem, tostarp testa piemēriem.']
+    "classifier":{
+      en:["Classifier — AI Drawing Recognition | MIND CIRCUIT","Draw an object and see what AI recognises using K-nearest neighbors. Inspect real Quick, Draw! examples and teach the classifier your own drawings."],
+      ru:["Classifier — распознавание рисунков с помощью ИИ | MIND CIRCUIT","Нарисуй предмет и узнай, как ИИ распознаёт его методом ближайших соседей. Изучай примеры Quick, Draw! и обучай классификатор своим рисункам."],
+      lv:["Classifier — zīmējumu atpazīšana ar MI | MIND CIRCUIT","Uzzīmē priekšmetu un uzzini, kā MI to atpazīst ar k tuvāko kaimiņu metodi. Apskati Quick, Draw! piemērus un apmāci klasifikatoru ar saviem zīmējumiem."]
     },
-    five:{
-      en:['Five — Regret Matching+ | MIND CIRCUIT','Play a five-gesture game against a classical opponent that adapts with Regret Matching+.'],
-      ru:['Five — адаптивная стратегия | MIND CIRCUIT','Сыграй в игру с пятью жестами против классического соперника, который адаптируется с помощью Regret Matching+.'],
-      lv:['Five — adaptīva stratēģija | MIND CIRCUIT','Spēlē piecu žestu spēli pret klasisku pretinieku, kas pielāgojas ar Regret Matching+.']
+    "five":{
+      en:["Rock Paper Scissors Lizard Spock vs AI — MIND CIRCUIT","Play rock, paper, scissors, lizard, Spock online against an adaptive AI. Challenge its Regret Matching+ strategy over 25 rounds and see how it learns."],
+      ru:["Камень, ножницы, бумага, ящерица, Спок против ИИ | MIND CIRCUIT","Играй онлайн в камень, ножницы, бумагу, ящерицу, Спока против адаптивного ИИ. Проверь свою стратегию за 25 раундов и наблюдай за Regret Matching+."],
+      lv:["Akmens, šķēres, papīrs, ķirzaka, Spoks pret MI | MIND CIRCUIT","Spēlē akmens, šķēres, papīrs, ķirzaka, Spoks tiešsaistē pret adaptīvu MI. Pārbaudi savu stratēģiju 25 raundos un vēro Regret Matching+ darbībā."]
     },
-    tactics:{
-      en:['Tactics — Minimax and Alpha-Beta | MIND CIRCUIT','Play 6×6 Reversi against a Minimax opponent and review its searched moves and Alpha-Beta pruning.'],
-      ru:['Tactics — поиск ходов | MIND CIRCUIT','Сыграй в реверси 6×6 против Minimax и изучи перебранные ходы и отсечения Alpha-Beta.'],
-      lv:['Tactics — gājienu meklēšana | MIND CIRCUIT','Spēlē 6×6 Reversi pret Minimax un apskati meklētos gājienus un Alpha-Beta atzarojumu atmešanu.']
+    "tactics":{
+      en:["Tactics — Play Reversi vs AI | MIND CIRCUIT","Play 6×6 Reversi online against AI. Explore Minimax and Alpha-Beta pruning, compare possible moves and inspect the opponent's simulated responses."],
+      ru:["Tactics — играть в реверси против ИИ | MIND CIRCUIT","Играй в реверси 6×6 онлайн против ИИ. Изучай Minimax, альфа-бета-отсечения, оценки ходов и просчитанные ответы соперника."],
+      lv:["Tactics — spēlē Reversi pret MI | MIND CIRCUIT","Spēlē 6×6 Reversi tiešsaistē pret MI. Izpēti Minimax un alfa-beta atzarošanu, gājienu vērtējumus un pretinieka simulētās atbildes."]
     }
   };
   const allowed=l=>langs.includes(l);

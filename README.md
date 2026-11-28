@@ -46,3 +46,5 @@ Serve the project root as a static site, including under a GitHub Pages reposito
 ## License
 
 Code: [MIT](LICENSE). Quick, Draw! sample: [CC BY 4.0](DATASET.md).
+
+Five is based on [Rock Paper Scissors Lizard Spock](https://www.samkass.com/theories/RPSSL.html), created by Sam Kass and Karen Bryla.

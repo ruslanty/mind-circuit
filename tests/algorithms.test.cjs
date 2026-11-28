@@ -147,6 +147,15 @@ test('Page titles and descriptions change for every page and supported language'
       window.siteUpdate(lang);
       values.push([document.title, meta.content]);
     }
+    const pageHtml = read(page === 'home' ? 'index.html' : page + '/index.html');
+    const [defaultTitle, defaultDescription] = values[0];
+    assert.ok(pageHtml.includes(`<title>${defaultTitle}</title>`), `${page} static title`);
+    for (const tag of ['name="description"', 'property="og:description"', 'name="twitter:description"']) {
+      assert.ok(pageHtml.includes(`<meta ${tag} content="${defaultDescription}">`), `${page} ${tag}`);
+    }
+    for (const tag of ['property="og:title"', 'name="twitter:title"']) {
+      assert.ok(pageHtml.includes(`<meta ${tag} content="${defaultTitle}">`), `${page} ${tag}`);
+    }
     for (const [title, description] of values) {
       assert.ok(title.length > 10);
       assert.ok(description.length > 30);
