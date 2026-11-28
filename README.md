@@ -2,18 +2,20 @@
 
 **Play. Learn. Outthink.**
 
+[**Play online →**](https://ruslanty.github.io/mind-circuit/)
+
 Six interactive experiments in classical artificial intelligence. Explore how algorithms predict, reason, learn and plan. Runs entirely in your browser, with English, Russian and Latvian interfaces.
 
 ## Experiments
 
 | Experiment | Method | Challenge |
 |---|---|---|
-| Predict Me | Frequencies, Markov chains, adaptive ensemble | Stay unpredictable as the machine learns your choices |
-| Deduction | Constraint satisfaction, information gain per cost | Identify the culprit before the assistant |
-| Hunter | Tabular Q-learning | Collect energy and reach the exit |
-| Classifier | K-nearest neighbors | Draw an object, inspect neighbors and teach corrections |
-| Five | Regret Matching+ | Play rock, paper, scissors, lizard, Spock |
-| Tactics | Minimax, alpha-beta pruning | Play 6×6 Reversi and inspect the search tree |
+| [Predict Me](https://ruslanty.github.io/mind-circuit/predict-me/) | Frequencies, Markov chains, adaptive ensemble | Stay unpredictable as the machine learns your choices |
+| [Deduction](https://ruslanty.github.io/mind-circuit/deduction/) | Constraint satisfaction, information gain per cost | Identify the culprit before the assistant |
+| [Hunter](https://ruslanty.github.io/mind-circuit/hunter/) | Tabular Q-learning | Collect energy and reach the exit |
+| [Classifier](https://ruslanty.github.io/mind-circuit/classifier/) | K-nearest neighbors | Draw an object, inspect neighbors and teach corrections |
+| [Five](https://ruslanty.github.io/mind-circuit/five/) | Regret Matching+ | Play rock, paper, scissors, lizard, Spock |
+| [Tactics](https://ruslanty.github.io/mind-circuit/tactics/) | Minimax, alpha-beta pruning | Play 6×6 Reversi and inspect the search tree |
 
 ## Run locally
 
