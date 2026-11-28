@@ -99,3 +99,12 @@ body[data-experiment="hunter"] footer{max-width:none;padding-inline:0}
   body[data-experiment="deduction"] .accuse-box .row{flex-wrap:wrap}
   body[data-experiment="deduction"] .accuse-box select,body[data-experiment="deduction"] .accuse-box .primary{width:100%}
 }
+
+/* Align numeric values across cards even when translated labels wrap. */
+.scoregrid>.stat,body[data-experiment="deduction"] .stats>.stat{display:flex;flex-direction:column;gap:5px}
+.scoregrid>.stat>.val,body[data-experiment="deduction"] .stats>.stat>strong{margin-top:auto}
+/* Shared rows keep the label, value and description aligned independently. */
+body[data-experiment="predict-me"] .metric-grid>.metric,
+body[data-experiment="predict-me"] .scoreboard>.score,
+body[data-experiment="hunter"] .metrics>.metric,
+body[data-experiment="tactics"] .trace-line>div{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0;align-items:start}
