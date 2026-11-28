@@ -2,9 +2,11 @@
 
 **Play. Learn. Outthink.**
 
-[**Play online →**](https://ruslanty.github.io/mind-circuit/)
+[**Play online →**](https://ruslanty.github.io/mind-circuit/) · [MIT License](LICENSE) · [Tests](https://github.com/ruslanty/mind-circuit/actions/workflows/tests.yml)
 
 Six interactive experiments in classical artificial intelligence. Explore how algorithms predict, reason, learn and plan. Runs entirely in your browser, with English, Russian and Latvian interfaces.
+
+[![MIND CIRCUIT experiment catalog](assets/home.webp)](https://ruslanty.github.io/mind-circuit/)
 
 ## Experiments
 
@@ -16,6 +18,12 @@ Six interactive experiments in classical artificial intelligence. Explore how al
 | [Classifier](https://ruslanty.github.io/mind-circuit/classifier/) | K-nearest neighbors | Draw an object, inspect neighbors and teach corrections |
 | [Five](https://ruslanty.github.io/mind-circuit/five/) | Regret Matching+ | Play rock, paper, scissors, lizard, Spock |
 | [Tactics](https://ruslanty.github.io/mind-circuit/tactics/) | Minimax, alpha-beta pruning | Play 6×6 Reversi and inspect the search tree |
+
+## Inside the experiments
+
+| [Classifier](https://ruslanty.github.io/mind-circuit/classifier/) | [Tactics](https://ruslanty.github.io/mind-circuit/tactics/) |
+| :---: | :---: |
+| ![Drawing recognition and nearest-neighbor examples](assets/classifier.webp) | ![Reversi board and Minimax decision analysis](assets/tactics.webp) |
 
 ## Run locally
 
